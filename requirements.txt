@@ -1,0 +1,6 @@
+streamlit
+google-genai
+pypdf
+numpy
+groq
+python-dotenv
